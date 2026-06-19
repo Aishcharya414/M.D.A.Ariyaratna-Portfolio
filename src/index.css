@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #5EC8D8;
+  color: #08141F;
+}
+
+.bp-corner {
+  position: relative;
+}
+.bp-corner::before,
+.bp-corner::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: #5EC8D8;
+  opacity: 0.6;
+}
+.bp-corner::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid;
+  border-left: 2px solid;
+}
+.bp-corner::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid;
+  border-right: 2px solid;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.text-glow { text-shadow: 0 0 20px rgba(255, 215, 0, 0.15); }
+.glass-card { background: rgba(10, 25, 47, 0.4); backdrop-filter: blur(8px); border: 1px solid rgba(100, 255, 218, 0.1); }
+.btn-primary { position: relative; overflow: hidden; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; transition: all 0.3s; }
+.btn-primary:hover { background-color: #f59e0b; box-shadow: 0 0 15px rgba(255,191,0,0.4); }
+
+/* Added Professional Styles */
+.text-glow {
+  text-shadow: 0 0 20px rgba(255, 191, 0, 0.2);
+}
+
+.glass-card {
+  background: rgba(8, 20, 31, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(94, 200, 216, 0.1);
+}
